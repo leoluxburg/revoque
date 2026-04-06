@@ -241,13 +241,10 @@ export default function NosotrosPage() {
 
         {/* Project gallery strip */}
         <div className="bg-grafito border-t border-white/5">
-          <div className="grid grid-cols-3 lg:grid-cols-6 h-32 lg:h-44">
+          <div className="grid grid-cols-3 h-32 lg:h-44">
             {[
               { src: "/images/projects/PH_BALCONY_0.png", label: "PH Balcony" },
               { src: "/images/projects/PH_TREBOL_0.png", label: "PH Trebol" },
-              { src: "/images/projects/OCEAN_REEF_PH_GARDEN_0.png", label: "Acabados" },
-              { src: "/images/projects/CASA_NOSTRA_TRATTORIA_0.png", label: "Interiores" },
-              { src: "/images/projects/VENECIA_ALBROOK_MALL_0.png", label: "Comercial" },
               { src: "/images/projects/BODEGA_EL_CRISOLpng.png", label: "Industrial" },
             ].map((item) => (
               <div key={item.label} className="relative overflow-hidden group">
