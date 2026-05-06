@@ -40,15 +40,15 @@ const contactMethods = [
     icon: "◎",
     label: "WhatsApp",
     value: "+507 6672-8688",
-    action: "https://wa.me/50766728688?text=Hola%2C%20me%20interesa%20cotizar%20un%20proyecto%20con%20INNOVALITE",
+    action: "https://wa.me/50766728688?text=Hola%2C%20me%20interesa%20cotizar%20un%20proyecto%20con%20INNOVALIGHT",
     cta: "Escribir ahora",
     isExternal: true,
   },
   {
     icon: "@",
     label: "Correo electrónico",
-    value: "contacto@innovalitepanama.com",
-    action: "mailto:contacto@innovalitepanama.com",
+    value: "contacto@innovalightpanama.com",
+    action: "mailto:contacto@innovalightpanama.com",
     cta: "Enviar correo",
     isExternal: false,
   },
@@ -107,7 +107,7 @@ export default function ContactoPage() {
   const [copied, setCopied] = useState(false);
 
   const handleCopyEmail = () => {
-    navigator.clipboard.writeText("contacto@innovalitepanama.com");
+    navigator.clipboard.writeText("contacto@innovalightpanama.com");
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };
@@ -224,7 +224,7 @@ export default function ContactoPage() {
                   initial={{ opacity: 0, y: 20 }}
                   animate={methodsInView ? { opacity: 1, y: 0 } : {}}
                   transition={{ delay: 0.2, duration: 0.6 }}
-                  href="https://wa.me/50766728688?text=Hola%2C%20me%20interesa%20cotizar%20un%20proyecto%20con%20INNOVALITE"
+                  href="https://wa.me/50766728688?text=Hola%2C%20me%20interesa%20cotizar%20un%20proyecto%20con%20INNOVALIGHT"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group flex items-center gap-5 bg-arena hover:bg-arena-light text-grafito p-8 font-semibold tracking-widest uppercase text-sm transition-all duration-300 mb-4 w-full"
@@ -244,7 +244,7 @@ export default function ContactoPage() {
                   initial={{ opacity: 0, y: 20 }}
                   animate={methodsInView ? { opacity: 1, y: 0 } : {}}
                   transition={{ delay: 0.3, duration: 0.6 }}
-                  href="mailto:contacto@innovalitepanama.com"
+                  href="mailto:contacto@innovalightpanama.com"
                   className="group flex items-center gap-5 border border-white/10 hover:border-arena/40 text-yeso/70 hover:text-yeso p-6 text-sm transition-all duration-300 w-full"
                   style={{ fontFamily: "var(--font-grotesk)" }}
                 >
@@ -252,7 +252,7 @@ export default function ContactoPage() {
                   <div className="flex flex-col items-start">
                     <span className="font-semibold tracking-widest uppercase text-xs">Correo electrónico</span>
                     <span className="text-concreto-light text-xs mt-0.5 font-normal normal-case tracking-normal" style={{ fontFamily: "var(--font-inter)" }}>
-                      contacto@innovalitepanama.com
+                      contacto@innovalightpanama.com
                     </span>
                   </div>
                   <button

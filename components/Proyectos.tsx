@@ -166,7 +166,7 @@ export default function Proyectos() {
           >
             {[
               { v: "+25", l: "Años de experiencia" },
-              { v: "+20", l: "Proyectos" },
+              { v: "+100", l: "Proyectos" },
               { v: "+100K", l: "m² construidos" },
             ].map((s) => (
               <div key={s.l} className="flex flex-col">

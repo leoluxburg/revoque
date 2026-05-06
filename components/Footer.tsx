@@ -22,7 +22,7 @@ export default function Footer() {
                 className="text-yeso text-lg tracking-[0.2em] font-bold"
                 style={{ fontFamily: "var(--font-grotesk)" }}
               >
-                INNOVALITE
+                INNOVALIGHT
               </span>
               <div className="w-full h-px bg-arena mt-1 mb-1.5" />
               <span className="text-concreto text-[9px] tracking-[0.25em]">
@@ -56,7 +56,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="mt-10 pt-6 border-t border-white/5 flex flex-col lg:flex-row lg:justify-between gap-3">
           <span className="text-concreto/50 text-[10px] tracking-wider">
-            © {currentYear} INNOVALITE. Todos los derechos reservados.
+            © {currentYear} INNOVALIGHT. Todos los derechos reservados.
           </span>
           <span className="text-concreto/50 text-[10px] tracking-wider">
             Ciudad de Panamá, República de Panamá

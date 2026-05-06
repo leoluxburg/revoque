@@ -315,7 +315,7 @@ export default function ServiciosPage() {
             >
               <Image
                 src="/images/projects/PH_BALCONY_0.png"
-                alt="PH Balcony — Proyecto referencia INNOVALITE"
+                alt="PH Balcony — Proyecto referencia INNOVALIGHT"
                 fill
                 className="object-cover"
                 sizes="50vw"

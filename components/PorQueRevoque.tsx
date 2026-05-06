@@ -110,27 +110,6 @@ export default function PorQueRevoque() {
           ))}
         </div>
 
-        {/* Bottom quote */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={isInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ delay: 1.2, duration: 0.6 }}
-          className="mt-16 pt-12 border-t border-white/8 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6"
-        >
-          <p
-            className="text-yeso/60 text-lg italic max-w-lg leading-relaxed"
-            style={{ fontFamily: "var(--font-inter)" }}
-          >
-            &ldquo;Desde PH Balcony con 15.800 m² hasta proyectos boutique de 6 meses — cada obra se entrega al nivel que fue especificada. Sin excepciones.&rdquo;
-          </p>
-          <a
-            href="#contacto"
-            className="flex-shrink-0 inline-flex items-center gap-3 text-arena text-sm font-semibold tracking-widest uppercase hover:gap-5 transition-all duration-300"
-            style={{ fontFamily: "var(--font-grotesk)" }}
-          >
-            Trabajemos juntos <span>→</span>
-          </a>
-        </motion.div>
       </div>
     </section>
   );

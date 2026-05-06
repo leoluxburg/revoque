@@ -54,7 +54,7 @@ const values = [
 
 const stats = [
   { value: "+25", label: "Años de experiencia" },
-  { value: "+20", label: "Proyectos ejecutados" },
+  { value: "+100", label: "Proyectos ejecutados" },
   { value: "+100K", label: "m² construidos" },
 ];
 
@@ -142,7 +142,7 @@ export default function NosotrosPage() {
           <div className="absolute inset-0">
             <Image
               src="/images/projects/PH_BALCONY_0.png"
-              alt="PH Balcony — Proyecto INNOVALITE"
+              alt="PH Balcony — Proyecto INNOVALIGHT"
               fill
               className="object-cover object-center"
               sizes="100vw"
@@ -244,7 +244,7 @@ export default function NosotrosPage() {
           <div className="grid grid-cols-3 h-32 lg:h-44">
             {[
               { src: "/images/projects/PH_BALCONY_0.png", label: "PH Balcony" },
-              { src: "/images/projects/PH_TREBOL_0.png", label: "PH Trebol" },
+              { src: "/images/projects/Business-Park-Panama.jpg", label: "Business Park Panama" },
               { src: "/images/projects/BODEGA_EL_CRISOLpng.png", label: "Industrial" },
             ].map((item) => (
               <div key={item.label} className="relative overflow-hidden group">
@@ -283,7 +283,7 @@ export default function NosotrosPage() {
                 </h2>
                 <div className="flex flex-col gap-5 text-concreto text-sm leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
                   <p>
-                    INNOVALITE nació de la convicción de que los acabados en drywall merecen el mismo rigor técnico que cualquier otro sistema. Durante más de 25 años hemos ejecutado proyectos residenciales, comerciales e industriales en todo Panamá y Estados Unidos.
+                    INNOVALIGHT nació de la convicción de que los acabados en drywall merecen el mismo rigor técnico que cualquier otro sistema. Durante más de 25 años hemos ejecutado proyectos residenciales, comerciales e industriales en todo Panamá y Estados Unidos.
                   </p>
                   <p>
                     Empezamos con proyectos boutique y fuimos creciendo hacia desarrollos de mayor escala. Hoy ejecutamos desde apartamentos modelo hasta torres de más de 100 unidades, siempre con el mismo estándar de calidad.
@@ -298,8 +298,8 @@ export default function NosotrosPage() {
               <div className="flex flex-col gap-4">
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <Image
-                    src="/images/projects/PH_DORAL_VIEW_6_0.png"
-                    alt="PH Doral View"
+                    src="/images/projects/sheraton-panama.jpg"
+                    alt="Sheraton Panama"
                     fill
                     className="object-cover"
                     sizes="(max-width: 1024px) 100vw, 50vw"
@@ -307,15 +307,15 @@ export default function NosotrosPage() {
                   <div className="absolute inset-0 bg-grafito/25" />
                   <div className="absolute bottom-4 left-4">
                     <span className="text-yeso/60 text-[10px] tracking-[0.2em] uppercase" style={{ fontFamily: "var(--font-grotesk)" }}>
-                      PH Doral View · 3,400 m²
+                      Sheraton Panama
                     </span>
                   </div>
                 </div>
                 <div className="grid grid-cols-2 gap-4">
                   <div className="relative aspect-square overflow-hidden">
                     <Image
-                      src="/images/projects/PH_LAS_ACACIAS_SUITES_0.png"
-                      alt="PH Las Acacias Suites"
+                      src="/images/projects/hardrock_hotel.jpg"
+                      alt="Hard Rock Hotel Panama"
                       fill
                       className="object-cover"
                       sizes="25vw"
@@ -323,14 +323,14 @@ export default function NosotrosPage() {
                     <div className="absolute inset-0 bg-grafito/25" />
                     <div className="absolute bottom-3 left-3">
                       <span className="text-yeso/50 text-[9px] tracking-[0.15em] uppercase" style={{ fontFamily: "var(--font-grotesk)" }}>
-                        Las Acacias
+                        Hard Rock Hotel
                       </span>
                     </div>
                   </div>
                   <div className="relative aspect-square overflow-hidden">
                     <Image
-                      src="/images/projects/PH_MIRAFLORES_SUITES_0.png"
-                      alt="PH Miraflores Suites"
+                      src="/images/projects/hotel-melia.jpg"
+                      alt="Hotel Meliá Panama"
                       fill
                       className="object-cover"
                       sizes="25vw"
@@ -338,7 +338,7 @@ export default function NosotrosPage() {
                     <div className="absolute inset-0 bg-grafito/25" />
                     <div className="absolute bottom-3 left-3">
                       <span className="text-yeso/50 text-[9px] tracking-[0.15em] uppercase" style={{ fontFamily: "var(--font-grotesk)" }}>
-                        Miraflores
+                        Hotel Meliá
                       </span>
                     </div>
                   </div>

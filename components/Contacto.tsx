@@ -9,7 +9,7 @@ export default function Contacto() {
   const [copied, setCopied] = useState(false);
 
   const handleCopyEmail = () => {
-    navigator.clipboard.writeText("info@innovalitepanama.com");
+    navigator.clipboard.writeText("info@innovalightpanama.com");
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };
@@ -66,7 +66,7 @@ export default function Contacto() {
               initial={{ opacity: 0, y: 20 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ delay: 0.5 }}
-              href="https://wa.me/50766728688?text=Hola%2C%20me%20interesa%20cotizar%20un%20proyecto%20con%20INNOVALITE"
+              href="https://wa.me/50766728688?text=Hola%2C%20me%20interesa%20cotizar%20un%20proyecto%20con%20INNOVALIGHT"
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex items-center gap-4 bg-arena hover:bg-arena-light text-grafito px-8 py-5 font-semibold tracking-widest uppercase text-sm transition-all duration-300 mb-8"
@@ -92,7 +92,7 @@ export default function Contacto() {
               >
                 <span className="text-arena/60 text-xs w-4">@</span>
                 <span className="text-sm" style={{ fontFamily: "var(--font-inter)" }}>
-                  contacto@innovalitepanama.com
+                  contacto@innovalightpanama.com
                 </span>
                 <span className="text-arena text-[10px] tracking-widest uppercase opacity-0 group-hover:opacity-100 transition-opacity">
                   {copied ? "Copiado" : "Copiar"}
@@ -125,7 +125,7 @@ export default function Contacto() {
                   className="text-yeso text-2xl font-bold tracking-[0.2em]"
                   style={{ fontFamily: "var(--font-grotesk)" }}
                 >
-                  INNOVALITE
+                  INNOVALIGHT
                 </span>
                 <div className="w-12 h-px bg-arena" />
                 <span className="text-arena text-[10px] tracking-[0.3em] uppercase">

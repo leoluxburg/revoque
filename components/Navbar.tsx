@@ -39,7 +39,7 @@ export default function Navbar() {
             className="text-yeso text-xl tracking-[0.2em] font-bold leading-none"
             style={{ fontFamily: "var(--font-grotesk)" }}
           >
-            INNOVALITE
+            INNOVALIGHT
           </span>
           <span className="text-arena text-[9px] tracking-[0.25em] font-light mt-0.5 opacity-80">
             ACABADOS EN YESO · PANAMÁ

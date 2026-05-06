@@ -13,7 +13,7 @@ const fadeUp: Variants = {
 
 const stats = [
   { value: "+25", label: "Años de experiencia" },
-  { value: "+20", label: "Proyectos ejecutados" },
+  { value: "+100", label: "Proyectos ejecutados" },
   { value: "+100K", label: "m² construidos" },
 ];
 
